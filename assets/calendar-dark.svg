@@ -394,7 +394,7 @@ text {font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#f4f4f5}
 <rect x="825" y="61" width="12" height="13" rx="2" fill="#54b6ea"/>
 <rect x="825" y="77" width="12" height="13" rx="2" class="empty"/>
 <rect x="825" y="93" width="12" height="13" rx="2" fill="#a3d9f6"/>
-<rect x="825" y="109" width="12" height="13" rx="2" fill="#a3d9f6"/>
+<rect x="825" y="109" width="12" height="13" rx="2" fill="#54b6ea"/>
 <text x="56" y="183" class="muted" font-size="14" font-weight="400">Last 12 months</text>
 <text x="666" y="183" class="muted" font-size="14" font-weight="400">Less</text>
 <rect x="708" y="171" width="13" height="13" rx="2" class="empty"/>
