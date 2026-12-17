@@ -13,4 +13,6 @@ I study Software Engineering at UTFPR and work in Level 1 Support at Certtus. I 
 
 ### GitHub activity
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg"><img src="assets/calendar.svg" width="100%" alt="Contribution calendar for the last 12 months"></picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity.svg" width="100%" alt="Daily contributions over the last year, including anonymized private activity"></picture>

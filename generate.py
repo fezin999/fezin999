@@ -2,6 +2,7 @@
 from base64 import b64encode
 import json
 import math
+from datetime import date
 import os
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -19,7 +20,7 @@ query {
     contributionsCollection {
       contributionCalendar {
         totalContributions
-        weeks { contributionDays { date contributionCount } }
+        weeks { contributionDays { date contributionCount contributionLevel } }
       }
     }
   }
@@ -98,6 +99,35 @@ def project(name, category, description, stack, cover):
     panel(name.lower(), 424, 350, name, items)
 
 
+def calendar_grid(weeks):
+    colors = {"NONE": 'class="empty"', "FIRST_QUARTILE": 'fill="#a3d9f6"',
+              "SECOND_QUARTILE": 'fill="#54b6ea"', "THIRD_QUARTILE": 'fill="#1793d1"',
+              "FOURTH_QUARTILE": 'fill="#076b9d"'}
+    items = ['<rect class="frame" x="1" y="1" width="858" height="202" rx="16"/>']
+    for row, name in [(1, "Mon"), (3, "Wed"), (5, "Fri")]:
+        items.append(label(17, 57 + row * 16, name, 14, "muted"))
+    step = 784 / len(weeks)
+    last_label = -50
+    month = None
+    for col, week in enumerate(weeks):
+        x = round(56 + col * step)
+        for day in week["contributionDays"]:
+            current = date.fromisoformat(day["date"])
+            if current.month != month and x - last_label >= 35 and x < 824:
+                items.append(label(x, 31, current.strftime("%b"), 14, "muted"))
+                last_label = x
+                month = current.month
+            y = 45 + current.isoweekday() % 7 * 16
+            paint = colors[day["contributionLevel"]]
+            items.append(f'<rect x="{x}" y="{y}" width="12" height="13" rx="2" {paint}/>')
+    items.append(label(56, 183, "Last 12 months", 14, "muted"))
+    items.append(label(666, 183, "Less", 14, "muted"))
+    for index, paint in enumerate(colors.values()):
+        items.append(f'<rect x="{708 + index * 17}" y="171" width="13" height="13" rx="2" {paint}/>')
+    items.append(label(800, 183, "More", 14, "muted"))
+    panel("calendar", 860, 204, "Daily contributions over the last year", items)
+
+
 def chart(calendar):
     weeks = calendar["weeks"]
     days = [day for week in weeks for day in week["contributionDays"]]
@@ -106,10 +136,17 @@ def chart(calendar):
     if len(days) < 365 or sum(counts) != total:
         raise ValueError("Incomplete GitHub calendar")
     peak = max(counts)
+    streak = longest = 0
+    for count in counts:
+        streak = streak + 1 if count else 0
+        longest = max(streak, longest)
+    calendar_grid(weeks)
     items = [
-        label(2, 29, f"{total} contributions", 23, "title", 600),
-        label(2, 58, f"{sum(n > 0 for n in counts)} active days · {peak} contributions on the busiest day", 17, "muted"),
-        label(634, 28, days[0]["date"] + " — " + days[-1]["date"], 15, "meta"),
+        label(2, 32, f"{total} contributions", 21, "title", 600),
+        label(313, 32, f"{sum(n > 0 for n in counts)} active days", 21, "title", 600),
+        label(570, 32, f"Longest streak · {longest} days", 21, "title", 600),
+        label(2, 60, f"{peak} contributions on the busiest day", 16, "muted"),
+        label(625, 60, days[0]["date"] + " — " + days[-1]["date"], 15, "meta"),
     ]
     step = 764 / len(weeks)
     for row in range(7):

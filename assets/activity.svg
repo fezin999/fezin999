@@ -9,9 +9,11 @@ text {font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#111}
 .frame {fill:#fff;stroke:#dedede}
 .empty {fill:#e8ebee}
 </style>
-<text x="2" y="29" class="title" font-size="23" font-weight="600">175 contributions</text>
-<text x="2" y="58" class="muted" font-size="17" font-weight="400">29 active days · 33 contributions on the busiest day</text>
-<text x="634" y="28" class="meta" font-size="15" font-weight="400">2025-12-14 — 2026-12-17</text>
+<text x="2" y="32" class="title" font-size="21" font-weight="600">175 contributions</text>
+<text x="313" y="32" class="title" font-size="21" font-weight="600">29 active days</text>
+<text x="570" y="32" class="title" font-size="21" font-weight="600">Longest streak · 3 days</text>
+<text x="2" y="60" class="muted" font-size="16" font-weight="400">33 contributions on the busiest day</text>
+<text x="625" y="60" class="meta" font-size="15" font-weight="400">2025-12-14 — 2026-12-17</text>
 <g transform="translate(3 193)"><path fill="#838b93" opacity="0.22" d="M0 2l11 8 13-2v3l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v3l-13 2Z"/><path class="empty" d="M0 2L13 0l11 8-13 2Z"/></g>
 <g transform="translate(17 192)"><path fill="#838b93" opacity="0.22" d="M0 2l11 8 13-2v3l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v3l-13 2Z"/><path class="empty" d="M0 2L13 0l11 8-13 2Z"/></g>
 <g transform="translate(32 191)"><path fill="#838b93" opacity="0.22" d="M0 2l11 8 13-2v3l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v3l-13 2Z"/><path class="empty" d="M0 2L13 0l11 8-13 2Z"/></g>
