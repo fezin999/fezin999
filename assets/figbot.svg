@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="270" viewBox="0 0 470 270">
+<title>FigBot</title>
+<rect x="1" y="1" width="468" height="268" rx="16" fill="#0b0d11" stroke="#29313d" stroke-width="2"/>
+<g font-family="DejaVu Sans Mono,monospace">
+<text x="24" y="36" fill="#56bcff" font-size="15" font-weight="400">01  /  OPEN SOURCE</text>
+<text x="23" y="85" fill="#f4f7fa" font-size="34" font-weight="700">FigBot</text>
+<text x="24" y="122" fill="#f4f7fa" font-size="18" font-weight="400">Turn photos and clips into WhatsApp</text>
+<text x="24" y="149" fill="#f4f7fa" font-size="18" font-weight="400">stickers locally, from your terminal.</text>
+<text x="24" y="189" fill="#a4b3c4" font-size="15" font-weight="400">TypeScript · Node.js · Sharp · FFmpeg</text>
+<path d="M24 211H446" stroke="#29313d"/>
+<text x="24" y="245" fill="#56bcff" font-size="17" font-weight="700">View source</text>
+<path d="M428 244l15-15m-13 0h13v13" fill="none" stroke="#56bcff" stroke-width="2"/>
+</g></svg>

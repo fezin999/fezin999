@@ -1,0 +1,32 @@
+name: Refresh profile
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [generate.py, arch.svg, .github/workflows/profile.yml]
+
+permissions:
+  contents: write
+
+concurrency: profile-refresh
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate SVGs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 generate.py
+      - name: Publish changed graphics
+        run: |
+          git add assets/*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile graphics"
+          git push
