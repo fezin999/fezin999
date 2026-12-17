@@ -1,16 +1,16 @@
-![Felipe Mezzomo França · Software Engineering at UTFPR · Web development, automation and Linux](assets/profile.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg"><img src="assets/profile.svg" width="100%" alt="Felipe Mezzomo França · Software Engineering · Web development and automation"></picture>
 
-[Portfolio](https://fezinn.com.br/) · [LinkedIn](https://www.linkedin.com/in/felipemezzomofranca/) · [Email](mailto:felipemezzomofranca@gmail.com)
+I study Software Engineering at UTFPR and work in Level 1 Support at Certtus. I build web apps and small tools for my Arch Linux setup.
 
-I study Software Engineering at UTFPR and work in Level 1 Support at Certtus. In my spare time, I build web apps and terminal tools on Arch Linux.
+[Portfolio ↗](https://fezinn.com.br/)　 [LinkedIn ↗](https://www.linkedin.com/in/felipemezzomofranca/)　 [Email](mailto:felipemezzomofranca@gmail.com)
 
-### Selected projects
+### Featured projects
 
-<a href="https://github.com/fezin999/figbot"><img src="assets/figbot.svg" width="49%" alt="FigBot · Open-source local WhatsApp sticker bot · View source"></a>
-<a href="https://fezinn.com.br/en/work/tymee"><img src="assets/tymee.svg" width="49%" alt="Tymee · Online booking for beauty professionals · Explore project"></a>
+<a href="https://fezinn.com.br/en/work/tymee"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tymee-dark.svg"><img src="assets/tymee.svg" width="49%" alt="Tymee · Online booking for salons · Read the case study"></picture></a>
+<a href="https://github.com/fezin999/figbot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/figbot-dark.svg"><img src="assets/figbot.svg" width="49%" alt="FigBot · WhatsApp sticker bot · View source"></picture></a>
 
-Read the project notes for [FigBot](https://fezinn.com.br/en/work/figbot) or [try Tymee](https://tymee.com.br/).
+[Open Tymee ↗](https://tymee.com.br/)　 [How I built FigBot →](https://fezinn.com.br/en/work/figbot)
 
-### Last 12 months
+### GitHub activity
 
-![GitHub activity by day, including anonymized private contributions](assets/activity.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity.svg" width="100%" alt="Daily contributions over the last year, including anonymized private activity"></picture>
