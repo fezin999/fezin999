@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="276" viewBox="0 0 860 276">
-<title>448 contributions in the last year</title>
+<title>476 contributions in the last year</title>
 <style>
 text {font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#f4f4f5}
 .title {letter-spacing:-.025em}
@@ -9,11 +9,11 @@ text {font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#f4f4f5}
 .frame {fill:#030303;stroke:#303033}
 .empty {fill:#292b2f}
 </style>
-<text x="2" y="32" class="title" font-size="21" font-weight="600">448 contributions</text>
-<text x="313" y="32" class="title" font-size="21" font-weight="600">36 active days</text>
+<text x="2" y="32" class="title" font-size="21" font-weight="600">476 contributions</text>
+<text x="313" y="32" class="title" font-size="21" font-weight="600">38 active days</text>
 <text x="570" y="32" class="title" font-size="21" font-weight="600">Longest streak · 3 days</text>
 <text x="2" y="60" class="muted" font-size="16" font-weight="400">46 contributions on the busiest day</text>
-<text x="625" y="60" class="meta" font-size="15" font-weight="400">2025-12-28 — 2027-01-01</text>
+<text x="625" y="60" class="meta" font-size="15" font-weight="400">2025-12-28 — 2027-01-02</text>
 <g transform="translate(3 193)"><path fill="#838b93" opacity="0.22" d="M0 2l11 8 13-2v3l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v3l-13 2Z"/><path class="empty" d="M0 2L13 0l11 8-13 2Z"/></g>
 <g transform="translate(17 192)"><path fill="#838b93" opacity="0.22" d="M0 2l11 8 13-2v3l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v3l-13 2Z"/><path class="empty" d="M0 2L13 0l11 8-13 2Z"/></g>
 <g transform="translate(32 191)"><path fill="#838b93" opacity="0.22" d="M0 2l11 8 13-2v3l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v3l-13 2Z"/><path class="empty" d="M0 2L13 0l11 8-13 2Z"/></g>
@@ -331,7 +331,7 @@ text {font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#f4f4f5}
 <g transform="translate(769 194)"><path fill="#838b93" opacity="0.22" d="M0 2l11 8 13-2v3l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v3l-13 2Z"/><path class="empty" d="M0 2L13 0l11 8-13 2Z"/></g>
 <g transform="translate(784 193)"><path fill="#838b93" opacity="0.22" d="M0 2l11 8 13-2v3l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v3l-13 2Z"/><path class="empty" d="M0 2L13 0l11 8-13 2Z"/></g>
 <g transform="translate(798 192)"><path fill="#838b93" opacity="0.22" d="M0 2l11 8 13-2v3l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v3l-13 2Z"/><path class="empty" d="M0 2L13 0l11 8-13 2Z"/></g>
-<g transform="translate(813 191)"><path fill="#838b93" opacity="0.22" d="M0 2l11 8 13-2v3l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v3l-13 2Z"/><path class="empty" d="M0 2L13 0l11 8-13 2Z"/></g>
+<g transform="translate(813 140)"><path fill="#1793d1" opacity="1" d="M0 2l11 8 13-2v54l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v54l-13 2Z"/><path fill="#64bbed" d="M0 2L13 0l11 8-13 2Z"/></g>
 <g transform="translate(75 253)"><path fill="#838b93" opacity="0.22" d="M0 2l11 8 13-2v3l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v3l-13 2Z"/><path class="empty" d="M0 2L13 0l11 8-13 2Z"/></g>
 <g transform="translate(89 252)"><path fill="#838b93" opacity="0.22" d="M0 2l11 8 13-2v3l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v3l-13 2Z"/><path class="empty" d="M0 2L13 0l11 8-13 2Z"/></g>
 <g transform="translate(104 251)"><path fill="#838b93" opacity="0.22" d="M0 2l11 8 13-2v3l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v3l-13 2Z"/><path class="empty" d="M0 2L13 0l11 8-13 2Z"/></g>
@@ -384,4 +384,5 @@ text {font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#f4f4f5}
 <g transform="translate(781 145)"><path fill="#1793d1" opacity="1" d="M0 2l11 8 13-2v62l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v62l-13 2Z"/><path fill="#64bbed" d="M0 2L13 0l11 8-13 2Z"/></g>
 <g transform="translate(796 203)"><path fill="#838b93" opacity="0.22" d="M0 2l11 8 13-2v3l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v3l-13 2Z"/><path class="empty" d="M0 2L13 0l11 8-13 2Z"/></g>
 <g transform="translate(810 175)"><path fill="#1793d1" opacity="1" d="M0 2l11 8 13-2v30l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v30l-13 2Z"/><path fill="#64bbed" d="M0 2L13 0l11 8-13 2Z"/></g>
+<g transform="translate(825 183)"><path fill="#1793d1" opacity="1" d="M0 2l11 8 13-2v21l-13 2-11-8Z"/><path opacity=".15" d="M11 10l13-2v21l-13 2Z"/><path fill="#64bbed" d="M0 2L13 0l11 8-13 2Z"/></g>
 </svg>
